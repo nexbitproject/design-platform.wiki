@@ -1,1 +1,1 @@
-![nexbit.io](Gra/Social Media Header590x242.png)
+![nexbit.io](https://github.com/nexbitproject/design-platform/blob/master/Gra/Social%20Media%20Header590x242.png)
